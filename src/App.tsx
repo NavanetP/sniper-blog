@@ -49,6 +49,7 @@ const BlogAE = React.lazy(() => import("./pages/BlogAE"));
 const BlogAF = React.lazy(() => import("./pages/BlogAF"));
 const BlogAG = React.lazy(() => import("./pages/BlogAG"));
 const BlogAH = React.lazy(() => import("./pages/BlogAH"));
+const BlogAI = React.lazy(() => import("./pages/BlogAI"));
 
 const queryClient = new QueryClient();
 
@@ -246,6 +247,11 @@ const App = () => (
             <Route
               path="/blog/ai-phishing-passkeys-yubikey-enterprise-mfa"
               element={<BlogAH />}
+            />
+
+            <Route
+              path="/blog/enterprise-network-security-zero-trust-sase-cisco"
+              element={<BlogAI />}
             />
 
 
